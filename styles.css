@@ -80,6 +80,15 @@ h4 {
   background: #202b3a;
 }
 
+.btn-small {
+  padding: 0.35rem 0.7rem;
+  font-size: 0.83rem;
+}
+
+.fav-toggle.is-active {
+  background: #166534;
+}
+
 .hidden {
   display: none !important;
 }
@@ -127,7 +136,7 @@ h4 {
 .controls {
   margin: 1rem 0;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.75rem;
 }
 
@@ -147,6 +156,29 @@ textarea {
   color: var(--text);
   padding: 0.7rem 0.8rem;
   font: inherit;
+}
+
+.toggle-label {
+  align-self: end;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: #0f1728;
+  color: var(--text);
+  padding: 0.7rem 0.8rem;
+  min-height: 46px;
+}
+
+.toggle-row input {
+  padding: 0;
+  margin: 0;
+  width: 1rem;
+  height: 1rem;
 }
 
 .add-review {
@@ -222,6 +254,10 @@ textarea {
 .score {
   color: #e7e8ff;
   font-weight: 600;
+}
+
+.card-actions {
+  margin-top: 0.55rem;
 }
 
 dialog {

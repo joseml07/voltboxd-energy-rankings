@@ -2,21 +2,27 @@ const STORAGE_KEYS = {
   users: "voltboxd_users",
   session: "voltboxd_session_user",
   customEntries: "voltboxd_custom_entries",
+  favorites: "voltboxd_favorites_by_user",
 };
 
 const state = {
   entries: [],
   filteredEntries: [],
   user: null,
+  favoriteIds: new Set(),
 };
 
 const els = {
   cards: document.getElementById("cards"),
   topPicks: document.getElementById("top-picks-grid"),
+  fridgeSection: document.getElementById("fridge-section"),
+  fridgeGrid: document.getElementById("fridge-grid"),
+  fridgeCount: document.getElementById("fridge-count"),
   cardTemplate: document.getElementById("card-template"),
   search: document.getElementById("search"),
   brandFilter: document.getElementById("brand-filter"),
   sort: document.getElementById("sort"),
+  favoritesOnly: document.getElementById("favorites-only"),
   statTotal: document.getElementById("stat-total"),
   statAvg: document.getElementById("stat-avg"),
   statBrand: document.getElementById("stat-brand"),
@@ -64,6 +70,12 @@ function normalizeEntry(entry, source = "dataset", createdBy = null) {
   };
 }
 
+function getEntryId(entry) {
+  return [entry.brand, entry.item, entry.ratingRaw || "na", entry.source, entry.createdBy || "na"]
+    .join("|")
+    .toLowerCase();
+}
+
 function readStorage(key, fallback) {
   try {
     const value = localStorage.getItem(key);
@@ -89,6 +101,8 @@ function fallbackImageDataUri() {
 
 function createCard(entry) {
   const node = els.cardTemplate.content.firstElementChild.cloneNode(true);
+  const entryId = getEntryId(entry);
+  node.dataset.entryId = entryId;
   const image = node.querySelector(".drink-image");
 
   image.src = entry.imageUrl || autoImageUrl(entry);
@@ -104,6 +118,11 @@ function createCard(entry) {
   node.querySelector(".comment").textContent = entry.comments || "No notes yet.";
   node.querySelector(".meta").textContent =
     entry.source === "user" ? `Added by @${entry.createdBy}` : "From original rankings";
+
+  const favoriteButton = node.querySelector(".fav-toggle");
+  const isFavorite = state.favoriteIds.has(entryId);
+  favoriteButton.textContent = isFavorite ? "Saved in fridge" : "Save to fridge";
+  favoriteButton.classList.toggle("is-active", isFavorite);
   return node;
 }
 
@@ -146,6 +165,21 @@ function renderTopPicks(entries) {
   top.forEach((entry) => els.topPicks.appendChild(createCard(entry)));
 }
 
+function renderFridge() {
+  if (!state.user) {
+    els.fridgeSection.classList.add("hidden");
+    els.fridgeGrid.innerHTML = "";
+    els.fridgeCount.textContent = "(0)";
+    return;
+  }
+
+  const favorites = state.entries.filter((entry) => state.favoriteIds.has(getEntryId(entry)));
+  els.fridgeGrid.innerHTML = "";
+  favorites.forEach((entry) => els.fridgeGrid.appendChild(createCard(entry)));
+  els.fridgeCount.textContent = `(${favorites.length})`;
+  els.fridgeSection.classList.toggle("hidden", favorites.length === 0);
+}
+
 function applyFilters() {
   const searchTerm = els.search.value.trim().toLowerCase();
   const brand = els.brandFilter.value;
@@ -161,6 +195,9 @@ function applyFilters() {
           .includes(searchTerm),
       ),
     );
+  }
+  if (state.user && els.favoritesOnly.checked) {
+    list = list.filter((entry) => state.favoriteIds.has(getEntryId(entry)));
   }
 
   list.sort((a, b) => {
@@ -196,11 +233,14 @@ function updateAuthUI() {
     els.openAuth.classList.add("hidden");
     els.logout.classList.remove("hidden");
     els.addReviewPanel.classList.remove("hidden");
+    els.favoritesOnly.disabled = false;
   } else {
     els.authState.textContent = "Not logged in";
     els.openAuth.classList.remove("hidden");
     els.logout.classList.add("hidden");
     els.addReviewPanel.classList.add("hidden");
+    els.favoritesOnly.checked = false;
+    els.favoritesOnly.disabled = true;
   }
 }
 
@@ -240,9 +280,26 @@ function signUp(username, password) {
   switchAuthTab("login");
 }
 
+function loadFavoritesForCurrentUser() {
+  if (!state.user) {
+    state.favoriteIds = new Set();
+    return;
+  }
+  const map = readStorage(STORAGE_KEYS.favorites, {});
+  state.favoriteIds = new Set(Array.isArray(map[state.user]) ? map[state.user] : []);
+}
+
+function saveFavoritesForCurrentUser() {
+  if (!state.user) return;
+  const map = readStorage(STORAGE_KEYS.favorites, {});
+  map[state.user] = [...state.favoriteIds];
+  writeStorage(STORAGE_KEYS.favorites, map);
+}
+
 function attachEvents() {
   [els.search, els.brandFilter, els.sort].forEach((el) => el.addEventListener("input", applyFilters));
   els.brandFilter.addEventListener("change", applyFilters);
+  els.favoritesOnly.addEventListener("change", applyFilters);
 
   els.openAuth.addEventListener("click", () => {
     switchAuthTab("login");
@@ -251,8 +308,12 @@ function attachEvents() {
   els.closeAuth.addEventListener("click", () => els.authModal.close());
   els.logout.addEventListener("click", () => {
     state.user = null;
+    state.favoriteIds = new Set();
     localStorage.removeItem(STORAGE_KEYS.session);
     updateAuthUI();
+    applyFilters();
+    renderTopPicks(state.entries);
+    renderFridge();
   });
 
   els.tabs.forEach((tab) =>
@@ -265,6 +326,10 @@ function attachEvents() {
     event.preventDefault();
     const form = new FormData(els.loginForm);
     login(String(form.get("username")).trim(), String(form.get("password")));
+    loadFavoritesForCurrentUser();
+    applyFilters();
+    renderTopPicks(state.entries);
+    renderFridge();
   });
 
   els.signupForm.addEventListener("submit", (event) => {
@@ -299,7 +364,29 @@ function attachEvents() {
     applyFilters();
     computeStats(state.entries);
     renderTopPicks(state.entries);
+    renderFridge();
     els.reviewForm.reset();
+  });
+
+  document.addEventListener("click", (event) => {
+    const button = event.target.closest(".fav-toggle");
+    if (!button) return;
+    if (!state.user) {
+      setFeedback("Login to save favorites to your fridge.");
+      switchAuthTab("login");
+      els.authModal.showModal();
+      return;
+    }
+
+    const card = button.closest(".drink-card");
+    if (!card || !card.dataset.entryId) return;
+    const entryId = card.dataset.entryId;
+    if (state.favoriteIds.has(entryId)) state.favoriteIds.delete(entryId);
+    else state.favoriteIds.add(entryId);
+    saveFavoritesForCurrentUser();
+    applyFilters();
+    renderTopPicks(state.entries);
+    renderFridge();
   });
 }
 
@@ -313,11 +400,13 @@ async function initialize() {
 
   state.entries = [...customEntries, ...baseEntries];
   state.user = localStorage.getItem(STORAGE_KEYS.session);
+  loadFavoritesForCurrentUser();
 
   refreshBrandFilter();
   applyFilters();
   computeStats(state.entries);
   renderTopPicks(state.entries);
+  renderFridge();
   updateAuthUI();
   attachEvents();
 }

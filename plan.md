@@ -21,6 +21,9 @@ Create a clean, modern "Letterboxd for energy drinks" site using `rank.json` as 
    - Fallback to branded placeholder image when remote loading fails.
 5. **Ship**
    - Initialize git repo, commit files, and push with `gh`.
+6. **Post-launch enhancement**
+   - Add a "My fridge" favorites feature per logged-in user.
+   - Add `start.sh` with automatic free-port selection for VPS-safe startup.
 
 ## Notes
 - Auth is intentionally lightweight (browser-local) for simple setup.

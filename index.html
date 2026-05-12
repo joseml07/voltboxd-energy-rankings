@@ -63,6 +63,13 @@
             <option value="name">Drink A-Z</option>
           </select>
         </label>
+        <label class="toggle-label">
+          Favorites
+          <span class="toggle-row">
+            <input id="favorites-only" type="checkbox" />
+            Show only saved drinks
+          </span>
+        </label>
       </section>
 
       <section id="add-review-panel" class="add-review hidden">
@@ -86,6 +93,11 @@
       <section class="top-picks">
         <h3>Top picks right now</h3>
         <div id="top-picks-grid" class="card-grid compact"></div>
+      </section>
+
+      <section id="fridge-section" class="top-picks hidden">
+        <h3>My fridge <span id="fridge-count">(0)</span></h3>
+        <div id="fridge-grid" class="card-grid compact"></div>
       </section>
 
       <section>
@@ -125,6 +137,9 @@
           <p class="score"></p>
           <p class="comment"></p>
           <p class="meta"></p>
+          <div class="card-actions">
+            <button class="btn btn-ghost btn-small fav-toggle" type="button">Save to fridge</button>
+          </div>
         </div>
       </article>
     </template>
