@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VoltBoxd | Energy Drink Rankings</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://source.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Energy Drink Social Rankings</p>
+          <h1>VoltBoxd</h1>
+        </div>
+        <div class="auth-controls">
+          <span id="auth-state">Not logged in</span>
+          <button id="open-auth" class="btn">Login / Sign up</button>
+          <button id="logout" class="btn btn-ghost hidden">Log out</button>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <h2>The Letterboxd of energy drinks.</h2>
+          <p>
+            Explore rankings, discover top flavors, and post your own drink ratings.
+          </p>
+        </div>
+        <div class="hero-stats">
+          <article class="stat-card">
+            <p>Total drinks</p>
+            <strong id="stat-total">-</strong>
+          </article>
+          <article class="stat-card">
+            <p>Average score</p>
+            <strong id="stat-avg">-</strong>
+          </article>
+          <article class="stat-card">
+            <p>Top brand</p>
+            <strong id="stat-brand">-</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="controls">
+        <label>
+          Search
+          <input id="search" type="search" placeholder="e.g. ultra, mango, ghost..." />
+        </label>
+        <label>
+          Brand
+          <select id="brand-filter"></select>
+        </label>
+        <label>
+          Sort
+          <select id="sort">
+            <option value="rating-desc">Rating: high to low</option>
+            <option value="rating-asc">Rating: low to high</option>
+            <option value="brand">Brand A-Z</option>
+            <option value="name">Drink A-Z</option>
+          </select>
+        </label>
+      </section>
+
+      <section id="add-review-panel" class="add-review hidden">
+        <h3>Add your rating</h3>
+        <form id="review-form">
+          <input name="brand" type="text" placeholder="Brand" required />
+          <input name="item" type="text" placeholder="Drink name" required />
+          <input
+            name="rating"
+            type="text"
+            placeholder="Rating (ex: 8.5/10)"
+            pattern=".{1,20}"
+            required
+          />
+          <input name="imageUrl" type="url" placeholder="Image URL (optional)" />
+          <textarea name="comments" placeholder="Quick thoughts (optional)"></textarea>
+          <button class="btn" type="submit">Post rating</button>
+        </form>
+      </section>
+
+      <section class="top-picks">
+        <h3>Top picks right now</h3>
+        <div id="top-picks-grid" class="card-grid compact"></div>
+      </section>
+
+      <section>
+        <h3>All rankings</h3>
+        <div id="cards" class="card-grid"></div>
+      </section>
+    </div>
+
+    <dialog id="auth-modal">
+      <div class="modal-head">
+        <h3>Welcome to VoltBoxd</h3>
+        <button id="close-auth" class="btn btn-ghost">Close</button>
+      </div>
+      <div class="tabs">
+        <button class="tab active" data-tab="login">Login</button>
+        <button class="tab" data-tab="signup">Sign up</button>
+      </div>
+      <form id="login-form" class="auth-form">
+        <input name="username" placeholder="Username" minlength="3" required />
+        <input name="password" type="password" placeholder="Password" minlength="6" required />
+        <button class="btn" type="submit">Login</button>
+      </form>
+      <form id="signup-form" class="auth-form hidden">
+        <input name="username" placeholder="Username" minlength="3" required />
+        <input name="password" type="password" placeholder="Password" minlength="6" required />
+        <button class="btn" type="submit">Create account</button>
+      </form>
+      <p id="auth-feedback" class="auth-feedback"></p>
+    </dialog>
+
+    <template id="card-template">
+      <article class="drink-card">
+        <img class="drink-image" alt="" loading="lazy" referrerpolicy="no-referrer" />
+        <div class="drink-body">
+          <p class="brand"></p>
+          <h4 class="name"></h4>
+          <p class="score"></p>
+          <p class="comment"></p>
+          <p class="meta"></p>
+        </div>
+      </article>
+    </template>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

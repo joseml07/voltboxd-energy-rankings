@@ -1,0 +1,291 @@
+:root {
+  color-scheme: dark;
+  --bg: #090d16;
+  --panel: #111827;
+  --muted: #9ca3af;
+  --text: #f3f4f6;
+  --line: #243041;
+  --accent: #4f46e5;
+  --accent-2: #22c55e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 20% 10%, #182038 0, transparent 40%),
+    radial-gradient(circle at 80% 0, #24114a 0, transparent 30%),
+    var(--bg);
+}
+
+.app-shell {
+  width: min(1150px, 92vw);
+  margin: 2rem auto 4rem;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--accent-2);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  margin: 0.4rem 0 0;
+  font-size: clamp(2rem, 3.6vw, 3rem);
+}
+
+h2,
+h3,
+h4 {
+  margin: 0;
+}
+
+.auth-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.55rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  filter: brightness(1.12);
+}
+
+.btn-ghost {
+  background: #202b3a;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.hero {
+  margin-top: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: color-mix(in hsl, var(--panel), black 8%);
+  padding: 1.1rem;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 1rem;
+}
+
+.hero-copy p {
+  color: var(--muted);
+  max-width: 55ch;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.stat-card {
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  background: #0f1728;
+  padding: 0.9rem;
+}
+
+.stat-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.stat-card strong {
+  margin-top: 0.35rem;
+  font-size: 1.1rem;
+  display: block;
+}
+
+.controls {
+  margin: 1rem 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+label {
+  display: grid;
+  gap: 0.4rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: #0f1728;
+  color: var(--text);
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+}
+
+.add-review {
+  border: 1px solid var(--line);
+  border-radius: 0.95rem;
+  background: color-mix(in srgb, #0f1728, black 8%);
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+#review-form {
+  margin-top: 0.75rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+#review-form textarea,
+#review-form button {
+  grid-column: 1 / -1;
+}
+
+.card-grid {
+  margin-top: 0.7rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.8rem;
+}
+
+.card-grid.compact {
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+}
+
+.drink-card {
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  background: var(--panel);
+  overflow: hidden;
+}
+
+.drink-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.drink-body {
+  padding: 0.8rem;
+}
+
+.brand {
+  margin: 0;
+  color: var(--accent-2);
+  font-size: 0.79rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.name {
+  margin-top: 0.35rem;
+  font-size: 1rem;
+}
+
+.score,
+.comment,
+.meta {
+  margin: 0.36rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.score {
+  color: #e7e8ff;
+  font-weight: 600;
+}
+
+dialog {
+  width: min(460px, 92vw);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #0f1728;
+  color: var(--text);
+  padding: 1rem;
+}
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 60%);
+}
+
+.modal-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.tabs {
+  display: flex;
+  margin: 0.85rem 0;
+  gap: 0.5rem;
+}
+
+.tab {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 0.65rem;
+  border: 1px solid var(--line);
+  background: #1d2737;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.tab.active {
+  background: var(--accent);
+  border-color: transparent;
+}
+
+.auth-form {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.auth-feedback {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  min-height: 1.1rem;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .controls {
+    grid-template-columns: 1fr;
+  }
+
+  #review-form {
+    grid-template-columns: 1fr;
+  }
+}

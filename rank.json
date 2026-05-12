@@ -1,0 +1,963 @@
+[
+  {
+    "Brand": "Red bull",
+    "Item": "Red bull",
+    "Rating": "6/10",
+    "Comments": "idrk tbh"
+  },
+  {
+    "Brand": "Red bull",
+    "Item": "Red one",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Red bull",
+    "Item": "Green one",
+    "Rating": "7/10",
+    "Comments": "like"
+  },
+  {
+    "Brand": "Red bull",
+    "Item": "Yellow",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Red bull",
+    "Item": "Blue",
+    "Rating": "5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Red bull",
+    "Item": "Fuji Apple",
+    "Rating": "8.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Red bull",
+    "Item": "Watermelon",
+    "Rating": "5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Red bull",
+    "Item": "White one",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Red bull",
+    "Item": "June berry",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Red bull",
+    "Item": "Sakura",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Red bull",
+    "Item": "Original",
+    "Rating": "8.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Red bull",
+    "Item": "Vanilla bean fruit",
+    "Rating": "4/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Red bull",
+    "Item": "Wild berry",
+    "Rating": "4.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Monster",
+    "Rating": "8/10",
+    "Comments": "solid boost to energy, no real crash but not a ton of focus/energy, tho"
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Import",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Strawberry shot",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Lando Norris",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Strawberry shot zero",
+    "Rating": "7.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Nitro",
+    "Rating": "8/10",
+    "Comments": "calories are the issue"
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Orange nitro",
+    "Rating": "7.5",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Peaches nd cream",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Orange cream(old)",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Orange creamsicle(new)",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Strawberry kiwi",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "White pineapple",
+    "Rating": "8.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Original",
+    "Rating": "6.5-7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra white",
+    "Rating": "8.5/10",
+    "Comments": "the standard comparason drink"
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra red white and blue razz",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra vice guava",
+    "Rating": "6.75/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra blue hawaiian",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra peach",
+    "Rating": "5.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra punk punch",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra purple",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra orange",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra passion",
+    "Rating": "9.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra strawberry",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra ruby rose",
+    "Rating": "5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra ROSÀ",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra blue",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Ultra watermelon",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Peach tea",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Green tea",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Vicking berry",
+    "Rating": "6.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Lemonade+tea",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Wild berry lemonade",
+    "Rating": "4/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Electric blue",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Aussie lemon",
+    "Rating": "3/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Mango loco",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Khaotic",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "BAD APPLE",
+    "Rating": "9.5/10",
+    "Comments": "prob my fav full cal energy drink)"
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Pipeline punch",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Pacific punch",
+    "Rating": "7/10",
+    "Comments": "🏳️‍🌈"
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Lo cal",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Zero sugar",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Monster",
+    "Item": "Rio",
+    "Rating": "4/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Reign",
+    "Item": "Reign",
+    "Rating": "6/10",
+    "Comments": "caffeine and woodchips"
+  },
+  {
+    "Brand": "Reign",
+    "Item": "Sour gummy worm",
+    "Rating": "8.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Reign",
+    "Item": "Orange cream",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Ghost",
+    "Rating": "9/10",
+    "Comments": "solid energy that last long, great focus"
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Blueberry",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Redberry",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Creamcilcke",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Cerry limeade",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Merica' pop",
+    "Rating": "5:5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Old Strawbango",
+    "Rating": "11/10",
+    "Comments": "💔"
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "New strabango",
+    "Rating": "8.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Grape",
+    "Rating": "9.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Grape cran",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Peach",
+    "Rating": "9/10",
+    "Comments": "not recently in rotation bc of season"
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Sour stripes",
+    "Rating": "8.75/10",
+    "Comments": "💔"
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Raspberry cream",
+    "Rating": "9/10",
+    "Comments": "update"
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Green Apple warhead",
+    "Rating": "6.7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Warheads black cherry",
+    "Rating": "6.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Warheads watermellon",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Og colada",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Strawberry watermelon",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Warheads other one",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Sweadish fish",
+    "Rating": "8.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "EDM lemonade",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Lemon lime",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Mango",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Sour pink lemonade",
+    "Rating": "7.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Faze pop",
+    "Rating": "3/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "OG",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ghost",
+    "Item": "Ice tea lemonade",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Bang",
+    "Item": "Bang",
+    "Rating": null,
+    "Comments": "ALLL AWFUL 🤮"
+  },
+  {
+    "Brand": "Bang",
+    "Item": "Purple haze",
+    "Rating": "6/10",
+    "Comments": "only alright flavor"
+  },
+  {
+    "Brand": "Bang",
+    "Item": "Noob",
+    "Rating": "7/10",
+    "Comments": "nice lil boost, good focus, hard asf to get tho"
+  },
+  {
+    "Brand": "Bang",
+    "Item": "Strawberry kiwi",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Bang",
+    "Item": "strawberry shortcake",
+    "Rating": "5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Bang",
+    "Item": "Citrus",
+    "Rating": "7.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Oxy shread",
+    "Item": "Oxy shread",
+    "Rating": "6.5/10",
+    "Comments": "it's aight, but sorta expensive for its performance"
+  },
+  {
+    "Brand": "Oxy shread",
+    "Item": "Baja paradise or something",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Oxy shread",
+    "Item": "Big apple",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gym weed",
+    "Item": "Gym weed",
+    "Rating": "9/10",
+    "Comments": "focus + energy are immaculate"
+  },
+  {
+    "Brand": "Gym weed",
+    "Item": "Rainbow sherbet",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gym weed",
+    "Item": "Pear pineapple",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gym weed",
+    "Item": "Candy shop",
+    "Rating": null,
+    "Comments": "🤮"
+  },
+  {
+    "Brand": "Celcius",
+    "Item": "Celcius: (essentals)",
+    "Rating": "6.5/10",
+    "Comments": "really solid, but sorta laking in focus ingredients"
+  },
+  {
+    "Brand": "Celcius",
+    "Item": "Mango",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Celcius",
+    "Item": "Strawberry dragon fruit",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Celcius",
+    "Item": "Orange",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Celcius",
+    "Item": "Blueberry",
+    "Rating": "5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Celcius",
+    "Item": "Watermelon ice",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Celsius",
+    "Item": "Celsius(normal)",
+    "Rating": null,
+    "Comments": "Kinda buns in general"
+  },
+  {
+    "Brand": "Alani nu",
+    "Item": "Alani nu",
+    "Rating": null,
+    "Comments": null
+  },
+  {
+    "Brand": "Alani nu",
+    "Item": "Witches brew",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Alani nu",
+    "Item": "Cherry bomb",
+    "Rating": "7.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "C4",
+    "Item": "C4",
+    "Rating": "8/10",
+    "Comments": "really sweet, but also pretty good taste generally."
+  },
+  {
+    "Brand": "C4",
+    "Item": "Strawberry starburst",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "C4",
+    "Item": "Green apple",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "C4",
+    "Item": "Cereal killer",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "C4",
+    "Item": "Classic lemonade",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "C4",
+    "Item": "Watermelon",
+    "Rating": "7.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "C4",
+    "Item": "Skittles",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "C4",
+    "Item": "Popsicle grape",
+    "Rating": "7.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "C4",
+    "Item": "Frozen bombsicle",
+    "Rating": "7.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "C4(ultimate)",
+    "Item": "C4(ultimate)",
+    "Rating": null,
+    "Comments": null
+  },
+  {
+    "Brand": "C4(ultimate)",
+    "Item": "Artic snowcone",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "C4(ultimate)",
+    "Item": "Orange cream",
+    "Rating": "6.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "C4(ultimate)",
+    "Item": "WWE guava",
+    "Rating": null,
+    "Comments": "NEVER AGAIN"
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "Gorilla mind",
+    "Rating": "9.5/10",
+    "Comments": "Almost perfect, availability is the real problem 😢"
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "Iced tea",
+    "Rating": "6.5/10",
+    "Comments": "(REALLY good as a tea flavor, js not for me)"
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "Strawberry",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "White gummy bear",
+    "Rating": "9.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "Berry burst",
+    "Rating": "7.75/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "Blue raspberry",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "Orange",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "Tropic storm",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "Watermelon",
+    "Rating": "8.6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "Kiwi",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "Blackberry lemonade",
+    "Rating": "8.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "Black one",
+    "Rating": "9.5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "White ones",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Gorilla mind",
+    "Item": "Lemon",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Nos",
+    "Item": "Nos",
+    "Rating": "4/10",
+    "Comments": "monster but worse: bc of originality"
+  },
+  {
+    "Brand": "Nos",
+    "Item": "Sour green",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Nos",
+    "Item": "Purple one",
+    "Rating": null,
+    "Comments": null
+  },
+  {
+    "Brand": "Nos",
+    "Item": "Original",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "BUM energy",
+    "Item": "BUM energy",
+    "Rating": "6/10",
+    "Comments": "lil boost"
+  },
+  {
+    "Brand": "BUM energy",
+    "Item": "Pink lemonade BAD",
+    "Rating": null,
+    "Comments": "😔"
+  },
+  {
+    "Brand": "BUM energy",
+    "Item": "Dr Bum",
+    "Rating": null,
+    "Comments": "?"
+  },
+  {
+    "Brand": "BUM energy",
+    "Item": "Citrus",
+    "Rating": "5/10",
+    "Comments": null
+  },
+  {
+    "Brand": "BUM energy",
+    "Item": "Orange",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "BUM energy",
+    "Item": "Cherry",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "BUM energy",
+    "Item": "Champion something",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "BUM energy",
+    "Item": "Peach mango",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Jocko fuel",
+    "Item": "Jocko fuel",
+    "Rating": null,
+    "Comments": "🤮"
+  },
+  {
+    "Brand": "Full throttle",
+    "Item": "Whatever that one with the eagle is (Full throttle)",
+    "Rating": "3/10",
+    "Comments": "literally js monster..."
+  },
+  {
+    "Brand": "Full throttle",
+    "Item": "Original",
+    "Rating": "6/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Bucked up",
+    "Item": "Bucked up",
+    "Rating": null,
+    "Comments": null
+  },
+  {
+    "Brand": "Bucked up",
+    "Item": "Cherry",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Bucked up",
+    "Item": "Miami",
+    "Rating": "7/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Bucked up",
+    "Item": "Rocket pop",
+    "Rating": "4/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ryze",
+    "Item": "Ryze",
+    "Rating": null,
+    "Comments": null
+  },
+  {
+    "Brand": "Ryze",
+    "Item": "Sunny d",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Ryze",
+    "Item": "Frosted lemonade",
+    "Rating": "9/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Grizzly",
+    "Item": "Grizzly",
+    "Rating": null,
+    "Comments": null
+  },
+  {
+    "Brand": "Grizzly",
+    "Item": "Kiwi strawberry",
+    "Rating": "8/10",
+    "Comments": null
+  },
+  {
+    "Brand": "Grizzly",
+    "Item": "Sour gummy bear",
+    "Rating": "8/10",
+    "Comments": null
+  }
+]
+
